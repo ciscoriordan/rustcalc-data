@@ -1,0 +1,2968 @@
+{
+  "console" : {
+    "asOf" : "2026-12-26",
+    "estimates" : true,
+    "items" : [
+      {
+        "aliases" : "wood wooden door",
+        "ingredients" : {
+          "Wood" : 300
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Wooden Door"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 19,
+          "c4" : 1,
+          "hp" : 200,
+          "rocket" : 1,
+          "satchel" : 2
+        },
+        "recycle" : {
+          "Wood" : 180
+        },
+        "safeRecycle" : {
+          "Wood" : 120
+        },
+        "stack" : 1,
+        "tier" : 0,
+        "yield" : 1
+      },
+      {
+        "aliases" : "sm smd metal door",
+        "ingredients" : {
+          "Metal Fragments" : 150
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Sheet Metal Door"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 400,
+          "c4" : 44000,
+          "hp" : 250,
+          "rocket" : 22000,
+          "satchel" : 7000
+        },
+        "recycle" : {
+          "Metal Fragments" : 90
+        },
+        "safeRecycle" : {
+          "Metal Fragments" : 60
+        },
+        "stack" : 1,
+        "tier" : 0,
+        "yield" : 1
+      },
+      {
+        "aliases" : "garage gd shutter",
+        "ingredients" : {
+          "Gears" : 2,
+          "Metal Fragments" : 300
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Garage Door"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 400,
+          "c4" : 44000,
+          "hp" : 600,
+          "rocket" : 22000,
+          "satchel" : 7000
+        },
+        "recycle" : {
+          "Gears" : 1.2,
+          "Metal Fragments" : 180
+        },
+        "safeRecycle" : {
+          "Gears" : 0.8,
+          "Metal Fragments" : 120
+        },
+        "stack" : 1,
+        "tier" : 2,
+        "yield" : 1
+      },
+      {
+        "aliases" : "hqm armoured",
+        "ingredients" : {
+          "Gears" : 5,
+          "High Quality Metal" : 20
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Armored Door"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 400,
+          "c4" : 44000,
+          "hp" : 1000,
+          "rocket" : 22000,
+          "satchel" : 7000
+        },
+        "recycle" : {
+          "Gears" : 3,
+          "High Quality Metal" : 12
+        },
+        "safeRecycle" : {
+          "Gears" : 2,
+          "High Quality Metal" : 8
+        },
+        "stack" : 1,
+        "tier" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "wood wooden door",
+        "ingredients" : {
+          "Wood" : 350
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Wood Double Door"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 19,
+          "c4" : 1,
+          "hp" : 200,
+          "rocket" : 1,
+          "satchel" : 2
+        },
+        "recycle" : {
+          "Wood" : 210
+        },
+        "safeRecycle" : {
+          "Wood" : 140
+        },
+        "stack" : 1,
+        "tier" : 0,
+        "yield" : 1
+      },
+      {
+        "aliases" : "sm smd metal door",
+        "ingredients" : {
+          "Metal Fragments" : 200
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Sheet Metal Double Door"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 400,
+          "c4" : 44000,
+          "hp" : 250,
+          "rocket" : 22000,
+          "satchel" : 7000
+        },
+        "recycle" : {
+          "Metal Fragments" : 120
+        },
+        "safeRecycle" : {
+          "Metal Fragments" : 80
+        },
+        "stack" : 1,
+        "tier" : 0,
+        "yield" : 1
+      },
+      {
+        "aliases" : "hqm armoured",
+        "ingredients" : {
+          "Gears" : 5,
+          "High Quality Metal" : 25
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Armored Double Door"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 400,
+          "c4" : 44000,
+          "hp" : 1000,
+          "rocket" : 22000,
+          "satchel" : 7000
+        },
+        "recycle" : {
+          "Gears" : 3,
+          "High Quality Metal" : 15
+        },
+        "safeRecycle" : {
+          "Gears" : 2,
+          "High Quality Metal" : 10
+        },
+        "stack" : 1,
+        "tier" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "wooden",
+        "ingredients" : {
+          "Wood" : 200
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Wood Wall"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 49,
+          "c4" : 1,
+          "hp" : 250,
+          "rocket" : 2,
+          "satchel" : 3
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "yield" : 1
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+          "Stones" : 300
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Stone Wall"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 275,
+          "c4" : 27500,
+          "hp" : 500,
+          "rocket" : 13765,
+          "satchel" : 5150
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "yield" : 1
+      },
+      {
+        "aliases" : "metal wall sm",
+        "ingredients" : {
+          "Metal Fragments" : 200
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Sheet Metal Wall"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 250,
+          "c4" : 27500,
+          "hp" : 1000,
+          "rocket" : 13750,
+          "satchel" : 4350
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "yield" : 1
+      },
+      {
+        "aliases" : "hqm armoured",
+        "ingredients" : {
+          "High Quality Metal" : 25
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Armored Wall"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 250,
+          "c4" : 27500,
+          "hp" : 2000,
+          "rocket" : 13750,
+          "satchel" : 4350
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "yield" : 1
+      },
+      {
+        "aliases" : "c4 c-4 timed explosives",
+        "ingredients" : {
+          "Cloth" : 5,
+          "Explosives" : 20,
+          "Tech Trash" : 2
+        },
+        "kind" : {
+          "boom" : {
+            "_0" : "C4 Only"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Cloth" : 3,
+          "Explosives" : 12,
+          "Tech Trash" : 1.2
+        },
+        "safeRecycle" : {
+          "Cloth" : 2,
+          "Explosives" : 8,
+          "Tech Trash" : 0.8
+        },
+        "stack" : 10,
+        "tier" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "rockets basic",
+        "ingredients" : {
+          "Explosives" : 10,
+          "Gun Powder" : 150,
+          "Metal Pipe" : 2
+        },
+        "kind" : {
+          "boom" : {
+            "_0" : "Rockets Only"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Explosives" : 6,
+          "Gun Powder" : 90,
+          "Metal Pipe" : 1.2
+        },
+        "safeRecycle" : {
+          "Explosives" : 4,
+          "Gun Powder" : 60,
+          "Metal Pipe" : 0.8
+        },
+        "stack" : 3,
+        "tier" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "satchels",
+        "ingredients" : {
+          "Beancan Grenade" : 4,
+          "Rope" : 1,
+          "Small Stash" : 1
+        },
+        "kind" : {
+          "boom" : {
+            "_0" : "Satchels Only"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Beancan Grenade" : 2.4,
+          "Rope" : 0.6,
+          "Small Stash" : 0.6
+        },
+        "safeRecycle" : {
+          "Beancan Grenade" : 1.6,
+          "Rope" : 0.4,
+          "Small Stash" : 0.4
+        },
+        "stack" : 10,
+        "tier" : 1,
+        "yield" : 1
+      },
+      {
+        "aliases" : "explo explosive ammo rounds 556",
+        "ingredients" : {
+          "Gun Powder" : 20,
+          "Metal Fragments" : 10,
+          "Sulfur" : 10
+        },
+        "kind" : {
+          "boom" : {
+            "_0" : "Explosive Ammo Only"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Gun Powder" : 6,
+          "Metal Fragments" : 3,
+          "Sulfur" : 3
+        },
+        "safeRecycle" : {
+          "Gun Powder" : 4,
+          "Metal Fragments" : 2,
+          "Sulfur" : 2
+        },
+        "stack" : 128,
+        "tier" : 3,
+        "yield" : 2
+      },
+      {
+        "aliases" : "bean can",
+        "ingredients" : {
+          "Gun Powder" : 60,
+          "Metal Fragments" : 20
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Beancan Grenade"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Gun Powder" : 36,
+          "Metal Fragments" : 12
+        },
+        "safeRecycle" : {
+          "Gun Powder" : 24,
+          "Metal Fragments" : 8
+        },
+        "stack" : 5,
+        "tier" : 1,
+        "yield" : 1
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+          "Gun Powder" : 50,
+          "Low Grade Fuel" : 3,
+          "Metal Fragments" : 10,
+          "Sulfur" : 10
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Explosives"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Gun Powder" : 30,
+          "Low Grade Fuel" : 1.8,
+          "Metal Fragments" : 6,
+          "Sulfur" : 6
+        },
+        "safeRecycle" : {
+          "Gun Powder" : 20,
+          "Low Grade Fuel" : 1.2,
+          "Metal Fragments" : 4,
+          "Sulfur" : 4
+        },
+        "stack" : 100,
+        "tier" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring lamp",
+        "ingredients" : {
+          "Metal Fragments" : 50
+        },
+        "kind" : {
+          "device" : {
+            "_0" : "lightbulb"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Metal Fragments" : 30
+        },
+        "safeRecycle" : {
+          "Metal Fragments" : 20
+        },
+        "stack" : 10,
+        "tier" : 1,
+        "watts" : 2,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring irrigation",
+        "ingredients" : {
+          "Gears" : 1,
+          "Metal Fragments" : 200,
+          "Wood" : 250
+        },
+        "kind" : {
+          "device" : {
+            "_0" : "drop"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Gears" : 0.6,
+          "Metal Fragments" : 120,
+          "Wood" : 150
+        },
+        "safeRecycle" : {
+          "Gears" : 0.4,
+          "Metal Fragments" : 80,
+          "Wood" : 100
+        },
+        "stack" : 3,
+        "tier" : 2,
+        "watts" : 5,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring",
+        "ingredients" : {
+          "Metal Fragments" : 200
+        },
+        "kind" : {
+          "device" : {
+            "_0" : "heat.waves"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Metal Fragments" : 120
+        },
+        "safeRecycle" : {
+          "Metal Fragments" : 80
+        },
+        "stack" : 5,
+        "tier" : 1,
+        "watts" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring sentry",
+        "ingredients" : {
+          "CCTV Camera" : 1,
+          "High Quality Metal" : 10,
+          "Targeting Computer" : 1
+        },
+        "kind" : {
+          "device" : {
+            "_0" : "scope"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "CCTV Camera" : 0.6,
+          "High Quality Metal" : 6,
+          "Targeting Computer" : 0.6
+        },
+        "safeRecycle" : {
+          "CCTV Camera" : 0.4,
+          "High Quality Metal" : 4,
+          "Targeting Computer" : 0.4
+        },
+        "stack" : 1,
+        "tier" : 2,
+        "watts" : 10,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring",
+        "ingredients" : {
+          "High Quality Metal" : 5,
+          "Metal Fragments" : 200
+        },
+        "kind" : {
+          "device" : {
+            "_0" : "flame"
+          }
+        },
+        "listed" : true,
+        "note" : "Added in Industrial. Smelts ore without producing charcoal.",
+        "recycle" : {
+          "High Quality Metal" : 3,
+          "Metal Fragments" : 120
+        },
+        "safeRecycle" : {
+          "High Quality Metal" : 2,
+          "Metal Fragments" : 80
+        },
+        "stack" : 1,
+        "tier" : 2,
+        "watts" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "device" : {
+            "_0" : "video"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "High Quality Metal" : 1.8,
+          "Tech Trash" : 1.8
+        },
+        "safeRecycle" : {
+          "High Quality Metal" : 1.2,
+          "Tech Trash" : 1.2
+        },
+        "stack" : 64,
+        "watts" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "device" : {
+            "_0" : "powerplug"
+          }
+        },
+        "listed" : true,
+        "note" : "A RustCalc placeholder for any device. Set its name and draw on the wiring grid.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "watts" : 2,
+        "yield" : 1
+      },
+      {
+        "aliases" : "split power wiring",
+        "ingredients" : {
+          "Metal Fragments" : 75
+        },
+        "kind" : {
+          "branch" : {
+
+          }
+        },
+        "listed" : true,
+        "note" : "Sends the configured amount to Branch Out. The rest goes to Power Out. Set branch draw on the battery.",
+        "recycle" : {
+          "Metal Fragments" : 45
+        },
+        "safeRecycle" : {
+          "Metal Fragments" : 30
+        },
+        "stack" : 5,
+        "tier" : 1,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring Small battery",
+        "capacity" : 400,
+        "ingredients" : {
+          "High Quality Metal" : 5
+        },
+        "kind" : {
+          "battery" : {
+            "_0" : "Small"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "High Quality Metal" : 3
+        },
+        "safeRecycle" : {
+          "High Quality Metal" : 2
+        },
+        "stack" : 1,
+        "tier" : 1,
+        "watts" : 15,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring Medium battery",
+        "capacity" : 9000,
+        "ingredients" : {
+          "High Quality Metal" : 5,
+          "Tech Trash" : 1
+        },
+        "kind" : {
+          "battery" : {
+            "_0" : "Medium"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "High Quality Metal" : 3,
+          "Tech Trash" : 0.6
+        },
+        "safeRecycle" : {
+          "High Quality Metal" : 2,
+          "Tech Trash" : 0.4
+        },
+        "stack" : 1,
+        "tier" : 2,
+        "watts" : 50,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring Large battery",
+        "capacity" : 24000,
+        "ingredients" : {
+          "High Quality Metal" : 10,
+          "Tech Trash" : 2
+        },
+        "kind" : {
+          "battery" : {
+            "_0" : "Large"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "High Quality Metal" : 6,
+          "Tech Trash" : 1.2
+        },
+        "safeRecycle" : {
+          "High Quality Metal" : 4,
+          "Tech Trash" : 0.8
+        },
+        "stack" : 1,
+        "tier" : 2,
+        "watts" : 100,
+        "yield" : 1
+      },
+      {
+        "aliases" : "sulphur",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Sulfur"
+          }
+        },
+        "listed" : true,
+        "note" : "Smelt sulfur ore in a furnace.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 1000,
+        "yield" : 1
+      },
+      {
+        "aliases" : "gp gunpowder",
+        "ingredients" : {
+          "Charcoal" : 30,
+          "Sulfur" : 20
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Gun Powder"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Charcoal" : 1.8,
+          "Sulfur" : 1.2
+        },
+        "safeRecycle" : {
+          "Charcoal" : 1.2,
+          "Sulfur" : 0.8
+        },
+        "stack" : 1000,
+        "tier" : 1,
+        "yield" : 10
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Wood"
+          }
+        },
+        "listed" : true,
+        "note" : "Harvest trees. Burn wood to make charcoal.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 1000,
+        "yield" : 1
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Stones"
+          }
+        },
+        "listed" : true,
+        "note" : "Mine stone nodes or collect loose rocks.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 1000,
+        "yield" : 1
+      },
+      {
+        "aliases" : "frags metal frags",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Metal Fragments"
+          }
+        },
+        "listed" : true,
+        "note" : "Smelt metal ore in a furnace.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 1000,
+        "yield" : 1
+      },
+      {
+        "aliases" : "hqm high qual",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "High Quality Metal"
+          }
+        },
+        "listed" : true,
+        "note" : "Smelt high quality metal ore.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 100,
+        "yield" : 1
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+          "Metal Fragments" : 25,
+          "Scrap" : 100
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Gears"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Metal Fragments" : 15,
+          "Scrap" : 12
+        },
+        "safeRecycle" : {
+          "Metal Fragments" : 10,
+          "Scrap" : 8
+        },
+        "stack" : 20,
+        "tier" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Scrap"
+          }
+        },
+        "listed" : true,
+        "note" : "Find scrap in crates and barrels or recycle spare components.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 1000,
+        "yield" : 1
+      },
+      {
+        "aliases" : "pipes",
+        "ingredients" : {
+          "High Quality Metal" : 2,
+          "Scrap" : 20
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Metal Pipe"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "High Quality Metal" : 1.2,
+          "Scrap" : 6
+        },
+        "safeRecycle" : {
+          "High Quality Metal" : 0.8,
+          "Scrap" : 4
+        },
+        "stack" : 20,
+        "tier" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "hemp",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Cloth"
+          }
+        },
+        "listed" : true,
+        "note" : "Harvest hemp or recycle spare rope.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 1000,
+        "yield" : 1
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Rope"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Cloth" : 18
+        },
+        "safeRecycle" : {
+          "Cloth" : 12
+        },
+        "stack" : 50,
+        "yield" : 1
+      },
+      {
+        "aliases" : "techtrash",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Tech Trash"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "High Quality Metal" : 1.2,
+          "Scrap" : 24
+        },
+        "safeRecycle" : {
+          "High Quality Metal" : 0.8,
+          "Scrap" : 16
+        },
+        "stack" : 50,
+        "yield" : 1
+      },
+      {
+        "aliases" : "laptop",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Targeting Computer"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "High Quality Metal" : 1.2,
+          "Metal Fragments" : 60,
+          "Tech Trash" : 3
+        },
+        "safeRecycle" : {
+          "High Quality Metal" : 0.8,
+          "Metal Fragments" : 40,
+          "Tech Trash" : 2
+        },
+        "stack" : 64,
+        "yield" : 1
+      },
+      {
+        "aliases" : "lgf lowgrade",
+        "ingredients" : {
+          "Animal Fat" : 3,
+          "Cloth" : 1
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Low Grade Fuel"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Animal Fat" : 0.45,
+          "Cloth" : 0.15
+        },
+        "safeRecycle" : {
+          "Animal Fat" : 0.3,
+          "Cloth" : 0.1
+        },
+        "stack" : 500,
+        "tier" : 0,
+        "yield" : 4
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Animal Fat"
+          }
+        },
+        "listed" : true,
+        "note" : "Harvest animals with a bone knife or hunting knife.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 1000,
+        "yield" : 1
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Charcoal"
+          }
+        },
+        "listed" : true,
+        "note" : "Burn wood in a campfire or wood-burning furnace.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 1000,
+        "yield" : 1
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+          "Cloth" : 10
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Small Stash"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Cloth" : 6
+        },
+        "safeRecycle" : {
+          "Cloth" : 4
+        },
+        "stack" : 5,
+        "tier" : 0,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming cloth",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Hemp"
+          }
+        },
+        "listed" : true,
+        "note" : "Sweep grassy clearings and the edges of green forests. Pick tall, leafy hemp plants for cloth and seeds. Skip the snow.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 50,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming ",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Corn"
+          }
+        },
+        "listed" : true,
+        "note" : "Follow a narrow river inland from its mouth. Check both banks for tall stalks. Pick the corn and eat it for seeds.",
+        "nutrition" : {
+          "calories" : 75,
+          "healing" : 6,
+          "hydration" : 10,
+          "seconds" : 30
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming ",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Pumpkin"
+          }
+        },
+        "listed" : true,
+        "note" : "Walk both banks of a freshwater river. Look low among the reeds for orange pumpkins. Pick and eat them for seeds.",
+        "nutrition" : {
+          "calories" : 80,
+          "healing" : 8,
+          "hydration" : 30,
+          "seconds" : 30
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming ",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Potato"
+          }
+        },
+        "listed" : true,
+        "note" : "Walk through temperate woods. Check the ground between trees for low leafy plants with little flowers. Collect potatoes and save the seeds.",
+        "nutrition" : {
+          "calories" : 125,
+          "healing" : 6,
+          "hydration" : 5,
+          "seconds" : 60
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming berries tea",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Red berry"
+          }
+        },
+        "listed" : true,
+        "note" : "Search the floor of green forests for bushes with red fruit. Pick the berries and eat them for seeds. Keep each color separate.",
+        "nutrition" : {
+          "calories" : 5,
+          "healing" : 0,
+          "hydration" : 2,
+          "seconds" : 0
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming berries tea",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Blue berry"
+          }
+        },
+        "listed" : true,
+        "note" : "Search the floor of green forests for bushes with blue fruit. Pick the berries and eat them for seeds. Keep each color separate.",
+        "nutrition" : {
+          "calories" : 5,
+          "healing" : 0,
+          "hydration" : 2,
+          "seconds" : 0
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming berries tea",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Yellow berry"
+          }
+        },
+        "listed" : true,
+        "note" : "Search the floor of green forests for bushes with yellow fruit. Pick the berries and eat them for seeds. Keep each color separate.",
+        "nutrition" : {
+          "calories" : 5,
+          "healing" : 0,
+          "hydration" : 2,
+          "seconds" : 0
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming berries tea",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Green berry"
+          }
+        },
+        "listed" : true,
+        "note" : "Search the floor of green forests for bushes with green fruit. Pick the berries and eat them for seeds. Keep each color separate.",
+        "nutrition" : {
+          "calories" : 5,
+          "healing" : 0,
+          "hydration" : 2,
+          "seconds" : 0
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming berries tea",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "White berry"
+          }
+        },
+        "listed" : true,
+        "note" : "Search the floor of green forests for bushes with white fruit. Pick the berries and eat them for seeds. Keep each color separate.",
+        "nutrition" : {
+          "calories" : 5,
+          "healing" : 0,
+          "hydration" : 2,
+          "seconds" : 0
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming ",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Wheat"
+          }
+        },
+        "listed" : false,
+        "note" : "Look in green woodland and nearby clearings for golden stalks. Pick wild wheat and keep its seeds.",
+        "nutrition" : {
+          "calories" : 75,
+          "healing" : 6,
+          "hydration" : 10,
+          "seconds" : 30
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming ",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Sunflower"
+          }
+        },
+        "listed" : false,
+        "note" : "Search the green temperate biome. Check woodland edges and openings for sunflower flowers and pick them for seeds.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming ",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Rose"
+          }
+        },
+        "listed" : false,
+        "note" : "Search the green temperate biome. Check woodland edges and openings for rose flowers and pick them for seeds.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming ",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Orchid"
+          }
+        },
+        "listed" : false,
+        "note" : "Search the green temperate biome. Check woodland edges and openings for orchid flowers and pick them for seeds.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      }
+    ],
+    "prices" : {
+      "ammo" : 25,
+      "c4" : 2200,
+      "rockets" : 1400,
+      "satchels" : 480
+    }
+  },
+  "pc" : {
+    "asOf" : "2026-12-26",
+    "estimates" : false,
+    "items" : [
+      {
+        "aliases" : "wood wooden door",
+        "ingredients" : {
+          "Wood" : 300
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Wooden Door"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 19,
+          "c4" : 1,
+          "hp" : 200,
+          "rocket" : 1,
+          "satchel" : 2
+        },
+        "recycle" : {
+          "Wood" : 180
+        },
+        "safeRecycle" : {
+          "Wood" : 120
+        },
+        "stack" : 1,
+        "tier" : 0,
+        "yield" : 1
+      },
+      {
+        "aliases" : "sm smd metal door",
+        "ingredients" : {
+          "Metal Fragments" : 150
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Sheet Metal Door"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 400,
+          "c4" : 44000,
+          "hp" : 250,
+          "rocket" : 22000,
+          "satchel" : 7000
+        },
+        "recycle" : {
+          "Metal Fragments" : 90
+        },
+        "safeRecycle" : {
+          "Metal Fragments" : 60
+        },
+        "stack" : 1,
+        "tier" : 0,
+        "yield" : 1
+      },
+      {
+        "aliases" : "garage gd shutter",
+        "ingredients" : {
+          "Gears" : 2,
+          "Metal Fragments" : 300
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Garage Door"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 400,
+          "c4" : 44000,
+          "hp" : 600,
+          "rocket" : 22000,
+          "satchel" : 7000
+        },
+        "recycle" : {
+          "Gears" : 1.2,
+          "Metal Fragments" : 180
+        },
+        "safeRecycle" : {
+          "Gears" : 0.8,
+          "Metal Fragments" : 120
+        },
+        "stack" : 1,
+        "tier" : 2,
+        "yield" : 1
+      },
+      {
+        "aliases" : "hqm armoured",
+        "ingredients" : {
+          "Gears" : 5,
+          "High Quality Metal" : 20
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Armored Door"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 400,
+          "c4" : 44000,
+          "hp" : 1000,
+          "rocket" : 22000,
+          "satchel" : 7000
+        },
+        "recycle" : {
+          "Gears" : 3,
+          "High Quality Metal" : 12
+        },
+        "safeRecycle" : {
+          "Gears" : 2,
+          "High Quality Metal" : 8
+        },
+        "stack" : 1,
+        "tier" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "wood wooden door",
+        "ingredients" : {
+          "Wood" : 350
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Wood Double Door"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 19,
+          "c4" : 1,
+          "hp" : 200,
+          "rocket" : 1,
+          "satchel" : 2
+        },
+        "recycle" : {
+          "Wood" : 210
+        },
+        "safeRecycle" : {
+          "Wood" : 140
+        },
+        "stack" : 1,
+        "tier" : 0,
+        "yield" : 1
+      },
+      {
+        "aliases" : "sm smd metal door",
+        "ingredients" : {
+          "Metal Fragments" : 200
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Sheet Metal Double Door"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 400,
+          "c4" : 44000,
+          "hp" : 250,
+          "rocket" : 22000,
+          "satchel" : 7000
+        },
+        "recycle" : {
+          "Metal Fragments" : 120
+        },
+        "safeRecycle" : {
+          "Metal Fragments" : 80
+        },
+        "stack" : 1,
+        "tier" : 0,
+        "yield" : 1
+      },
+      {
+        "aliases" : "hqm armoured",
+        "ingredients" : {
+          "Gears" : 5,
+          "High Quality Metal" : 25
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Armored Double Door"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 400,
+          "c4" : 44000,
+          "hp" : 1000,
+          "rocket" : 22000,
+          "satchel" : 7000
+        },
+        "recycle" : {
+          "Gears" : 3,
+          "High Quality Metal" : 15
+        },
+        "safeRecycle" : {
+          "Gears" : 2,
+          "High Quality Metal" : 10
+        },
+        "stack" : 1,
+        "tier" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "wooden",
+        "ingredients" : {
+          "Wood" : 200
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Wood Wall"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 49,
+          "c4" : 1,
+          "hp" : 250,
+          "rocket" : 2,
+          "satchel" : 3
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "yield" : 1
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+          "Stones" : 300
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Stone Wall"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 275,
+          "c4" : 27500,
+          "hp" : 500,
+          "rocket" : 13765,
+          "satchel" : 5150
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "yield" : 1
+      },
+      {
+        "aliases" : "metal wall sm",
+        "ingredients" : {
+          "Metal Fragments" : 200
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Sheet Metal Wall"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 250,
+          "c4" : 27500,
+          "hp" : 1000,
+          "rocket" : 13750,
+          "satchel" : 4350
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "yield" : 1
+      },
+      {
+        "aliases" : "hqm armoured",
+        "ingredients" : {
+          "High Quality Metal" : 25
+        },
+        "kind" : {
+          "barrier" : {
+            "_0" : "Armored Wall"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "raid" : {
+          "ammo" : 250,
+          "c4" : 27500,
+          "hp" : 2000,
+          "rocket" : 13750,
+          "satchel" : 4350
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "yield" : 1
+      },
+      {
+        "aliases" : "c4 c-4 timed explosives",
+        "ingredients" : {
+          "Cloth" : 5,
+          "Explosives" : 20,
+          "Tech Trash" : 2
+        },
+        "kind" : {
+          "boom" : {
+            "_0" : "C4 Only"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Cloth" : 3,
+          "Explosives" : 12,
+          "Tech Trash" : 1.2
+        },
+        "safeRecycle" : {
+          "Cloth" : 2,
+          "Explosives" : 8,
+          "Tech Trash" : 0.8
+        },
+        "stack" : 10,
+        "tier" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "rockets basic",
+        "ingredients" : {
+          "Explosives" : 10,
+          "Gun Powder" : 150,
+          "Metal Pipe" : 2
+        },
+        "kind" : {
+          "boom" : {
+            "_0" : "Rockets Only"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Explosives" : 6,
+          "Gun Powder" : 90,
+          "Metal Pipe" : 1.2
+        },
+        "safeRecycle" : {
+          "Explosives" : 4,
+          "Gun Powder" : 60,
+          "Metal Pipe" : 0.8
+        },
+        "stack" : 3,
+        "tier" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "satchels",
+        "ingredients" : {
+          "Beancan Grenade" : 4,
+          "Rope" : 1,
+          "Small Stash" : 1
+        },
+        "kind" : {
+          "boom" : {
+            "_0" : "Satchels Only"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Beancan Grenade" : 2.4,
+          "Rope" : 0.6,
+          "Small Stash" : 0.6
+        },
+        "safeRecycle" : {
+          "Beancan Grenade" : 1.6,
+          "Rope" : 0.4,
+          "Small Stash" : 0.4
+        },
+        "stack" : 10,
+        "tier" : 1,
+        "yield" : 1
+      },
+      {
+        "aliases" : "explo explosive ammo rounds 556",
+        "ingredients" : {
+          "Gun Powder" : 20,
+          "Metal Fragments" : 10,
+          "Sulfur" : 10
+        },
+        "kind" : {
+          "boom" : {
+            "_0" : "Explosive Ammo Only"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Gun Powder" : 6,
+          "Metal Fragments" : 3,
+          "Sulfur" : 3
+        },
+        "safeRecycle" : {
+          "Gun Powder" : 4,
+          "Metal Fragments" : 2,
+          "Sulfur" : 2
+        },
+        "stack" : 128,
+        "tier" : 3,
+        "yield" : 2
+      },
+      {
+        "aliases" : "bean can",
+        "ingredients" : {
+          "Gun Powder" : 60,
+          "Metal Fragments" : 20
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Beancan Grenade"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Gun Powder" : 36,
+          "Metal Fragments" : 12
+        },
+        "safeRecycle" : {
+          "Gun Powder" : 24,
+          "Metal Fragments" : 8
+        },
+        "stack" : 5,
+        "tier" : 1,
+        "yield" : 1
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+          "Gun Powder" : 50,
+          "Low Grade Fuel" : 3,
+          "Metal Fragments" : 10,
+          "Sulfur" : 10
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Explosives"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Gun Powder" : 30,
+          "Low Grade Fuel" : 1.8,
+          "Metal Fragments" : 6,
+          "Sulfur" : 6
+        },
+        "safeRecycle" : {
+          "Gun Powder" : 20,
+          "Low Grade Fuel" : 1.2,
+          "Metal Fragments" : 4,
+          "Sulfur" : 4
+        },
+        "stack" : 100,
+        "tier" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring lamp",
+        "ingredients" : {
+          "Metal Fragments" : 50
+        },
+        "kind" : {
+          "device" : {
+            "_0" : "lightbulb"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Metal Fragments" : 30
+        },
+        "safeRecycle" : {
+          "Metal Fragments" : 20
+        },
+        "stack" : 10,
+        "tier" : 1,
+        "watts" : 2,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring irrigation",
+        "ingredients" : {
+          "Gears" : 1,
+          "Metal Fragments" : 200,
+          "Wood" : 250
+        },
+        "kind" : {
+          "device" : {
+            "_0" : "drop"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Gears" : 0.6,
+          "Metal Fragments" : 120,
+          "Wood" : 150
+        },
+        "safeRecycle" : {
+          "Gears" : 0.4,
+          "Metal Fragments" : 80,
+          "Wood" : 100
+        },
+        "stack" : 3,
+        "tier" : 2,
+        "watts" : 5,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring",
+        "ingredients" : {
+          "Metal Fragments" : 200
+        },
+        "kind" : {
+          "device" : {
+            "_0" : "heat.waves"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Metal Fragments" : 120
+        },
+        "safeRecycle" : {
+          "Metal Fragments" : 80
+        },
+        "stack" : 5,
+        "tier" : 1,
+        "watts" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring sentry",
+        "ingredients" : {
+          "CCTV Camera" : 1,
+          "High Quality Metal" : 10,
+          "Targeting Computer" : 1
+        },
+        "kind" : {
+          "device" : {
+            "_0" : "scope"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "CCTV Camera" : 0.6,
+          "High Quality Metal" : 6,
+          "Targeting Computer" : 0.6
+        },
+        "safeRecycle" : {
+          "CCTV Camera" : 0.4,
+          "High Quality Metal" : 4,
+          "Targeting Computer" : 0.4
+        },
+        "stack" : 1,
+        "tier" : 2,
+        "watts" : 10,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring",
+        "ingredients" : {
+          "High Quality Metal" : 5,
+          "Metal Fragments" : 200
+        },
+        "kind" : {
+          "device" : {
+            "_0" : "flame"
+          }
+        },
+        "listed" : true,
+        "note" : "Smelts ore without producing charcoal.",
+        "recycle" : {
+          "High Quality Metal" : 3,
+          "Metal Fragments" : 120
+        },
+        "safeRecycle" : {
+          "High Quality Metal" : 2,
+          "Metal Fragments" : 80
+        },
+        "stack" : 1,
+        "tier" : 2,
+        "watts" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "device" : {
+            "_0" : "video"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "High Quality Metal" : 1.8,
+          "Tech Trash" : 1.8
+        },
+        "safeRecycle" : {
+          "High Quality Metal" : 1.2,
+          "Tech Trash" : 1.2
+        },
+        "stack" : 64,
+        "watts" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "device" : {
+            "_0" : "powerplug"
+          }
+        },
+        "listed" : true,
+        "note" : "A RustCalc placeholder for any device. Set its name and draw on the wiring grid.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "watts" : 2,
+        "yield" : 1
+      },
+      {
+        "aliases" : "split power wiring",
+        "ingredients" : {
+          "Metal Fragments" : 75
+        },
+        "kind" : {
+          "branch" : {
+
+          }
+        },
+        "listed" : true,
+        "note" : "Sends the configured amount to Branch Out. The rest goes to Power Out. Set branch draw on the battery.",
+        "recycle" : {
+          "Metal Fragments" : 45
+        },
+        "safeRecycle" : {
+          "Metal Fragments" : 30
+        },
+        "stack" : 5,
+        "tier" : 1,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring Small battery",
+        "capacity" : 400,
+        "ingredients" : {
+          "High Quality Metal" : 5
+        },
+        "kind" : {
+          "battery" : {
+            "_0" : "Small"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "High Quality Metal" : 3
+        },
+        "safeRecycle" : {
+          "High Quality Metal" : 2
+        },
+        "stack" : 1,
+        "tier" : 1,
+        "watts" : 15,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring Medium battery",
+        "capacity" : 9000,
+        "ingredients" : {
+          "High Quality Metal" : 5,
+          "Tech Trash" : 1
+        },
+        "kind" : {
+          "battery" : {
+            "_0" : "Medium"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "High Quality Metal" : 3,
+          "Tech Trash" : 0.6
+        },
+        "safeRecycle" : {
+          "High Quality Metal" : 2,
+          "Tech Trash" : 0.4
+        },
+        "stack" : 1,
+        "tier" : 2,
+        "watts" : 50,
+        "yield" : 1
+      },
+      {
+        "aliases" : "power wiring Large battery",
+        "capacity" : 24000,
+        "ingredients" : {
+          "High Quality Metal" : 10,
+          "Tech Trash" : 2
+        },
+        "kind" : {
+          "battery" : {
+            "_0" : "Large"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "High Quality Metal" : 6,
+          "Tech Trash" : 1.2
+        },
+        "safeRecycle" : {
+          "High Quality Metal" : 4,
+          "Tech Trash" : 0.8
+        },
+        "stack" : 1,
+        "tier" : 2,
+        "watts" : 100,
+        "yield" : 1
+      },
+      {
+        "aliases" : "sulphur",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Sulfur"
+          }
+        },
+        "listed" : true,
+        "note" : "Smelt sulfur ore in a furnace.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 1000,
+        "yield" : 1
+      },
+      {
+        "aliases" : "gp gunpowder",
+        "ingredients" : {
+          "Charcoal" : 30,
+          "Sulfur" : 20
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Gun Powder"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Charcoal" : 1.8,
+          "Sulfur" : 1.2
+        },
+        "safeRecycle" : {
+          "Charcoal" : 1.2,
+          "Sulfur" : 0.8
+        },
+        "stack" : 1000,
+        "tier" : 1,
+        "yield" : 10
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Wood"
+          }
+        },
+        "listed" : true,
+        "note" : "Harvest trees. Burn wood to make charcoal.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 1000,
+        "yield" : 1
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Stones"
+          }
+        },
+        "listed" : true,
+        "note" : "Mine stone nodes or collect loose rocks.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 1000,
+        "yield" : 1
+      },
+      {
+        "aliases" : "frags metal frags",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Metal Fragments"
+          }
+        },
+        "listed" : true,
+        "note" : "Smelt metal ore in a furnace.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 1000,
+        "yield" : 1
+      },
+      {
+        "aliases" : "hqm high qual",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "High Quality Metal"
+          }
+        },
+        "listed" : true,
+        "note" : "Smelt high quality metal ore.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 100,
+        "yield" : 1
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+          "Metal Fragments" : 25,
+          "Scrap" : 100
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Gears"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Metal Fragments" : 15,
+          "Scrap" : 12
+        },
+        "safeRecycle" : {
+          "Metal Fragments" : 10,
+          "Scrap" : 8
+        },
+        "stack" : 20,
+        "tier" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Scrap"
+          }
+        },
+        "listed" : true,
+        "note" : "Find scrap in crates and barrels or recycle spare components.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 1000,
+        "yield" : 1
+      },
+      {
+        "aliases" : "pipes",
+        "ingredients" : {
+          "High Quality Metal" : 2,
+          "Scrap" : 20
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Metal Pipe"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "High Quality Metal" : 1.2,
+          "Scrap" : 6
+        },
+        "safeRecycle" : {
+          "High Quality Metal" : 0.8,
+          "Scrap" : 4
+        },
+        "stack" : 20,
+        "tier" : 3,
+        "yield" : 1
+      },
+      {
+        "aliases" : "hemp",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Cloth"
+          }
+        },
+        "listed" : true,
+        "note" : "Harvest hemp or recycle spare rope.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 1000,
+        "yield" : 1
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Rope"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Cloth" : 18
+        },
+        "safeRecycle" : {
+          "Cloth" : 12
+        },
+        "stack" : 50,
+        "yield" : 1
+      },
+      {
+        "aliases" : "techtrash",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Tech Trash"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "High Quality Metal" : 1.2,
+          "Scrap" : 24
+        },
+        "safeRecycle" : {
+          "High Quality Metal" : 0.8,
+          "Scrap" : 16
+        },
+        "stack" : 50,
+        "yield" : 1
+      },
+      {
+        "aliases" : "laptop",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Targeting Computer"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "High Quality Metal" : 1.2,
+          "Metal Fragments" : 60,
+          "Tech Trash" : 3
+        },
+        "safeRecycle" : {
+          "High Quality Metal" : 0.8,
+          "Metal Fragments" : 40,
+          "Tech Trash" : 2
+        },
+        "stack" : 64,
+        "yield" : 1
+      },
+      {
+        "aliases" : "lgf lowgrade",
+        "ingredients" : {
+          "Animal Fat" : 3,
+          "Cloth" : 1
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Low Grade Fuel"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Animal Fat" : 0.45,
+          "Cloth" : 0.15
+        },
+        "safeRecycle" : {
+          "Animal Fat" : 0.3,
+          "Cloth" : 0.1
+        },
+        "stack" : 500,
+        "tier" : 0,
+        "yield" : 4
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Animal Fat"
+          }
+        },
+        "listed" : true,
+        "note" : "Harvest animals with a bone knife or hunting knife.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 1000,
+        "yield" : 1
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Charcoal"
+          }
+        },
+        "listed" : true,
+        "note" : "Burn wood in a campfire or wood-burning furnace.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 1000,
+        "yield" : 1
+      },
+      {
+        "aliases" : "",
+        "ingredients" : {
+          "Cloth" : 10
+        },
+        "kind" : {
+          "resource" : {
+            "_0" : "Small Stash"
+          }
+        },
+        "listed" : true,
+        "note" : "",
+        "recycle" : {
+          "Cloth" : 6
+        },
+        "safeRecycle" : {
+          "Cloth" : 4
+        },
+        "stack" : 5,
+        "tier" : 0,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming cloth",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Hemp"
+          }
+        },
+        "listed" : true,
+        "note" : "Sweep grassy clearings and the edges of green forests. Pick tall, leafy hemp plants for cloth and seeds. Skip the snow.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 50,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming ",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Corn"
+          }
+        },
+        "listed" : true,
+        "note" : "Follow a narrow river inland from its mouth. Check both banks for tall stalks. Pick the corn and eat it for seeds.",
+        "nutrition" : {
+          "calories" : 75,
+          "healing" : 6,
+          "hydration" : 10,
+          "seconds" : 30
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming ",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Pumpkin"
+          }
+        },
+        "listed" : true,
+        "note" : "Walk both banks of a freshwater river. Look low among the reeds for orange pumpkins. Pick and eat them for seeds.",
+        "nutrition" : {
+          "calories" : 80,
+          "healing" : 8,
+          "hydration" : 30,
+          "seconds" : 30
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming ",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Potato"
+          }
+        },
+        "listed" : true,
+        "note" : "Walk through temperate woods. Check the ground between trees for low leafy plants with little flowers. Collect potatoes and save the seeds.",
+        "nutrition" : {
+          "calories" : 125,
+          "healing" : 6,
+          "hydration" : 5,
+          "seconds" : 60
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming berries tea",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Red berry"
+          }
+        },
+        "listed" : true,
+        "note" : "Search the floor of green forests for bushes with red fruit. Pick the berries and eat them for seeds. Keep each color separate.",
+        "nutrition" : {
+          "calories" : 5,
+          "healing" : 0,
+          "hydration" : 2,
+          "seconds" : 0
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming berries tea",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Blue berry"
+          }
+        },
+        "listed" : true,
+        "note" : "Search the floor of green forests for bushes with blue fruit. Pick the berries and eat them for seeds. Keep each color separate.",
+        "nutrition" : {
+          "calories" : 5,
+          "healing" : 0,
+          "hydration" : 2,
+          "seconds" : 0
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming berries tea",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Yellow berry"
+          }
+        },
+        "listed" : true,
+        "note" : "Search the floor of green forests for bushes with yellow fruit. Pick the berries and eat them for seeds. Keep each color separate.",
+        "nutrition" : {
+          "calories" : 5,
+          "healing" : 0,
+          "hydration" : 2,
+          "seconds" : 0
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming berries tea",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Green berry"
+          }
+        },
+        "listed" : true,
+        "note" : "Search the floor of green forests for bushes with green fruit. Pick the berries and eat them for seeds. Keep each color separate.",
+        "nutrition" : {
+          "calories" : 5,
+          "healing" : 0,
+          "hydration" : 2,
+          "seconds" : 0
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming berries tea",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "White berry"
+          }
+        },
+        "listed" : true,
+        "note" : "Search the floor of green forests for bushes with white fruit. Pick the berries and eat them for seeds. Keep each color separate.",
+        "nutrition" : {
+          "calories" : 5,
+          "healing" : 0,
+          "hydration" : 2,
+          "seconds" : 0
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming ",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Wheat"
+          }
+        },
+        "listed" : true,
+        "note" : "Look in green woodland and nearby clearings for golden stalks. Pick wild wheat and keep its seeds.",
+        "nutrition" : {
+          "calories" : 75,
+          "healing" : 6,
+          "hydration" : 10,
+          "seconds" : 30
+        },
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming ",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Sunflower"
+          }
+        },
+        "listed" : true,
+        "note" : "Search the green temperate biome. Check woodland edges and openings for sunflower flowers and pick them for seeds.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming ",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Rose"
+          }
+        },
+        "listed" : true,
+        "note" : "Search the green temperate biome. Check woodland edges and openings for rose flowers and pick them for seeds.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      },
+      {
+        "aliases" : "seeds clones farming ",
+        "ingredients" : {
+
+        },
+        "kind" : {
+          "crop" : {
+            "_0" : "Orchid"
+          }
+        },
+        "listed" : true,
+        "note" : "Search the green temperate biome. Check woodland edges and openings for orchid flowers and pick them for seeds.",
+        "recycle" : {
+
+        },
+        "safeRecycle" : {
+
+        },
+        "stack" : 20,
+        "yield" : 1
+      }
+    ],
+    "prices" : {
+      "ammo" : 25,
+      "c4" : 2200,
+      "rockets" : 1400,
+      "satchels" : 480
+    }
+  },
+  "revision" : 1,
+  "schema" : 1
+}
